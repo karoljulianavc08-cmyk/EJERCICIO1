@@ -29,3 +29,12 @@ while continuar == "si":
 
     # Mostramos el promedio
     print("El promedio final es:", promedio)
+
+    if promedio >= 4.5:
+        print(nombre, "tiene un rendimiento Excelente ")
+
+    elif promedio >= 3.0:
+        print(nombre, "Aprobó la materia ")
+
+    else:
+        print(nombre, "Reprobó la materia ")
