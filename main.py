@@ -38,3 +38,8 @@ while continuar == "si":
 
     else:
         print(nombre, "Reprobó la materia ")
+
+     # Preguntamos si desea continuar
+    continuar = input("¿Desea evaluar otro estudiante? (si/no): ")
+
+print("Gracias por usar el programa ")
